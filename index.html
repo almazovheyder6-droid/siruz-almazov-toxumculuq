@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siruz Almazov | Toxumçuluq Təsərrüfatı</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #263b2c;
+  line-height: 1.6;
+}
+
+header {
+  background: #174b2c;
+  color: white;
+  padding: 28px 6%;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #d9ead9;
+  margin-top: 5px;
+}
+
+nav {
+  background: #ffffff;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 2px 10px #00000012;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  text-decoration: none;
+  color: #205b32;
+  font-weight: bold;
+  margin: 0 15px;
+}
+
+nav a:hover {
+  color: #8ba94d;
+}
+
+.hero {
+  min-height: 490px;
+  background:
+  linear-gradient(#123d2b66,#123d2b66),
+  url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+.hero h2 {
+  font-size: 46px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.hero a {
+  display: inline-block;
+  background: #ffffff;
+  color: #205b32;
+  padding: 13px 28px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+section {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.section-title {
+  color: #205b32;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about {
+  background: #f5f9f3;
+}
+
+.about p {
+  max-width: 750px;
+  margin: 10px auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.card {
+  background: #f5f9f3;
+  padding: 35px 20px;
+  border-radius: 12px;
+  border-bottom: 4px solid #39834b;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #205b32;
+  margin-bottom: 12px;
+}
+
+.gallery {
+  background: #f5f9f3;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.contact {
+  background: #ffffff;
+}
+
+.contact p {
+  margin: 12px;
+}
+
+footer {
+  background: #174b2c;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width: 650px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 7px;
+    font-size: 14px;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+}
+.whatsapp-btn {
+  display: inline-block;
+  background: #25D366;
+  color: white;
+  padding: 15px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+  background: #168c43;
+  transform: scale(1.04);
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SIRUZ ALMAZOV</h1>
+  <p>TOXUMÇULUQ TƏSƏRRÜFATI</p>
+</header>
+
+<nav>
+  <a href="#home">Ana səhifə</a>
+  <a href="#about">Haqqımızda</a>
+  <a href="#seeds">Toxumlarımız</a>
+  <a href="#gallery">Fotoqalereya</a>
+  <a href="#contact">Əlaqə</a>
+</nav>
+
+<div class="hero" id="home">
+  <div>
+    <h2>Keyfiyyətli toxum, bol məhsul!</h2>
+    <p>Gələcəyin məhsuldar torpaqları üçün.</p>
+    <a href="#about">Bizim haqqımızda</a>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <h2 class="section-title">Haqqımızda</h2>
+  <p>
+    Siruz Almazov Toxumçuluq Təsərrüfatının
+    rəsmi internet səhifəsinə xoş gəlmisiniz!
+  </p>
+  <p>
+    Fəaliyyətimiz, toxum sortlarımız və
+    təsərrüfatımız haqqında məlumatları
+    bu səhifədə tapa bilərsiniz.
+  </p>
+</section>
+<section id="seeds">
+  <div class="container">
+    <h2>Toxumlarımız</h2>
+<div class="product-grid">
+
+  <div class="product-card">
+   <img src="images/bugda.png.jpeg" alt="Buğda toxumu">
+   <h3>Buğda toxumu</h3>
+<p>Növü: Lider R1, Lider R2, Yubiley 90 R1, Qrom R1</p>
+<p>Qiymət: Razılaşma yolu ilə</p>
+  </div>
+
+  <div class="product-card">
+   <img src="images/lider-r1.png.jpeg" alt="Lider R1 arpa toxumu">
+   <h3>Arpa toxumu</h3>
+<p>Növü: Dəyanətli R1, Dəyanətli R2</p>
+<p>Qiymət: Razılaşma yolu ilə</p>
+  </div>
+
+  <div class="product-card">
+    <img src="images/noxud.png.jpeg" alt="Noxud toxumu">
+    <h3>Noxud toxumu</h3>
+<p>Növü: Noxud, Sultan R2</p>
+<p>Qiymət: Razılaşma yolu ilə</p>
+  </div>
+
+</div>
+   <img src="images/bugda.png" width="300">
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Əlaqə</h2>
+ <a class="whatsapp-btn"
+href="https://wa.me/994505755010"
+target="_blank">
+  WhatsApp ilə əlaqə
+</a>
+  <p>Bizimlə əlaqə saxlamaq üçün:</p>
+  <p>Telefon: +994 50 575 50 10</p>
+  <p>Ünvan: Qobustan rayon Sündü kəndi</p>
+</section>
+
+<footer>
+  <p>© 2026 Siruz Almazov Toxumçuluq Təsərrüfatı</p>
+  <p>Keyfiyyətli toxum, bol məhsul!</p>
+</footer>
+
+</body>
+</html>
